@@ -1,0 +1,54 @@
+{
+  "body": {
+    "sign": "0c64c173dd608255552ed5da7f2d6a17",
+    "body": {
+      "memberId": "2023001234",
+      "orgId": "YOUR_ORG_CODE",
+      "pageNum": 1,
+      "flag": true,
+      "nested": {
+        "x": 1
+      },
+      "arr": [
+        1,
+        2
+      ],
+      "sign": "0c64c173dd608255552ed5da7f2d6a17",
+      "ts": "1700000000000",
+      "nonce": "0.123456789"
+    }
+  },
+  "params": {
+    "sign": "0c64c173dd608255552ed5da7f2d6a17",
+    "query": {
+      "memberId": "2023001234",
+      "orgId": "YOUR_ORG_CODE",
+      "pageNum": 1,
+      "flag": true,
+      "sign": "0c64c173dd608255552ed5da7f2d6a17",
+      "ts": "1700000000000",
+      "nonce": "0.123456789"
+    },
+    "body": {
+      "sign": "0c64c173dd608255552ed5da7f2d6a17",
+      "ts": "1700000000000",
+      "nonce": "0.123456789"
+    }
+  },
+  "plain": {
+    "sign": "0c64c173dd608255552ed5da7f2d6a17",
+    "body": {
+      "memberId": "2023001234",
+      "orgId": "YOUR_ORG_CODE",
+      "pageNum": 1,
+      "flag": true,
+      "nested": {
+        "x": 1
+      },
+      "arr": [
+        1,
+        2
+      ]
+    }
+  }
+}

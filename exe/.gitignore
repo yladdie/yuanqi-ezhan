@@ -1,0 +1,9 @@
+# 真实配置：不要提交
+secrets.go
+
+# 构建产物
+*.exe
+*.syso
+
+# 前端构建产物：构建前从 ../assets/frontend/ 复制过来，不进仓库
+public/
