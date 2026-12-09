@@ -1,6 +1,10 @@
+# Fuck, Fuck, Fuck
+
+Screw the "Yuanqi E-Zhan" WeChat mini-program—it’s a piece of trash that just takes your money and offers zero after-sales support. It swallowed $0.40 of mine for nothing. F*** Yuanqi E-Zhan!
+
 # 交院元气e站
 
-当前版本：0.1。
+当前版本：0.1
 
 这个项目是一个校园生活小工具，平时在学校里查取水码、看洗衣机状态用的。它不是元气e站官方出的东西，只是个人学习交流的作品，和官方没有任何关系。
 
